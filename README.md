@@ -8,11 +8,11 @@ I'm passionate about building intelligent solutions, exploring emerging technolo
 
 ## 🔲 About Me
 
- 🔘 BSc (Hons) Artificial Intelligence and Data Science graduate.
- 🔘 Conducted academic research on **Federated Unlearning**, exploring privacy-preserving machine learning and the trade-offs between model utility, privacy, and efficiency.
- 🔘 Industry experience in AI-powered applications, Generative AI, RAG-based solutions, document intelligence, and data science.
- 🔘 Interested in Machine Learning, Deep Learning, Generative AI, Data Engineering, and emerging technologies.
- 🔘 Always exploring new technologies, building projects, and expanding my technical knowledge.
+- 🔘 BSc (Hons) Artificial Intelligence and Data Science graduate.
+- 🔘 Conducted academic research on **Federated Unlearning**, exploring privacy-preserving machine learning and the trade-offs between model utility, privacy, and efficiency.
+- 🔘 Industry experience in AI-powered applications, Generative AI, RAG-based solutions, document intelligence, and data science.
+- 🔘 Interested in Machine Learning, Deep Learning, Generative AI, Data Engineering, and emerging technologies.
+- 🔘 Always exploring new technologies, building projects, and expanding my technical knowledge.
 
 ## 🔲 Technical Skills
 
