@@ -1,27 +1,56 @@
-# 👋 Welcome to Nina Abeyratne's GitHub Profile!
+# Hi, I'm Nina Abeyratne!
 
-Hello there! I'm Nina Abeyratne, an AI and Data Science Undergraduate at the Informatics Institute of Technology affiliated with Robert Gordon University.
+**AI & Data Science Graduate | Associate Data Scientist | Aspiring AI Engineer**
 
-## ℹ️ About Me
+I'm an AI and Data Science graduate from the **Informatics Institute of Technology (IIT)**, affiliated with **Robert Gordon University (RGU), UK**.
 
-I am passionate about leveraging artificial intelligence and data science to solve real-world problems and drive innovation. My academic journey has equipped me with a strong foundation in machine learning, data analysis, and software development.
+I'm passionate about building intelligent solutions, exploring emerging technologies, and applying data-driven approaches to real-world challenges. My interests span Artificial Intelligence, Machine Learning, Data Science, Data Engineering, and intelligent systems.
 
-## 🚀 Projects
+## 🔲 About Me
 
-Feel free to explore my repositories to see more of my work!
+ 🔘 BSc (Hons) Artificial Intelligence and Data Science graduate.
+ 🔘 Conducted academic research on **Federated Unlearning**, exploring privacy-preserving machine learning and the trade-offs between model utility, privacy, and efficiency.
+ 🔘 Industry experience in AI-powered applications, Generative AI, RAG-based solutions, document intelligence, and data science.
+ 🔘 Interested in Machine Learning, Deep Learning, Generative AI, Data Engineering, and emerging technologies.
+ 🔘 Always exploring new technologies, building projects, and expanding my technical knowledge.
 
-## 📫 Contact Me
+## 🔲 Technical Skills
 
-- LinkedIn: (www.linkedin.com/in/nina-abeyratne)
-- Email: (ninadilkushi@gmail.com) 
+**Programming Languages**
+- Python, Java, R
 
+**AI & Machine Learning**
+- TensorFlow, PyTorch, Scikit-learn
+- Machine Learning, Deep Learning, Computer Vision
+- Generative AI, LLMs, RAG
 
-## 🔧 Skills
+**Data Science & Analytics**
+- Pandas, NumPy, Matplotlib
+- Data Analysis, Data Visualization, Statistical Analysis
 
-- Programming Languages: Python, R, Java
-- Machine Learning: TensorFlow, PyTorch, Scikit-learn
-- Data Analysis: Pandas, NumPy, Matplotlib
-- Databases: MySQL
-- Web Development: HTML, CSS, JavaScript
+**Cloud & Development**
+- Google Cloud Platform (GCP), Vertex AI
+- Flask, Django, REST APIs
+- Git, GitHub
 
-Let's connect and collaborate on exciting projects!
+**Databases & Tools**
+- MySQL, Google Cloud Storage
+- Jupyter Notebook, Google Colab, VS Code, Postman
+
+## 🔲 Featured Interests & Research
+
+- **Federated Unlearning:** Evaluating machine unlearning techniques in centralized and federated learning environments.
+- **Generative AI:** Building LLM-powered applications and RAG-based solutions.
+- **Intelligent Systems:** Exploring machine learning and computer vision applications.
+- **Data Science:** Transforming data into meaningful insights through analytical and predictive approaches.
+
+Feel free to explore my repositories for academic research, experiments, and personal projects!
+
+## 🔲 Let's Connect
+
+- 🔘 LinkedIn: [linkedin.com/in/nina-abeyratne](https://www.linkedin.com/in/nina-abeyratne/)
+- 🔘 Email: [ninadilkushi@gmail.com](mailto:ninadilkushi@gmail.com)
+
+---
+
+ *Always learning, building, and exploring what's possible with technology.*
